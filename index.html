@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sổ giao ca</title>
+  <meta name="theme-color" content="#1E3A5F">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- iPhone: chạy toàn màn hình khi mở từ màn hình chính -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sổ giao ca">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="bar">
+    <button id="back" class="bar-btn" hidden aria-label="Quay lại">‹</button>
+    <h1 id="title">Sổ giao ca</h1>
+    <button id="bar-action" class="bar-btn" hidden></button>
+  </header>
+  <main id="view"></main>
+  <div id="toast" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="vendor/firebase-web.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
